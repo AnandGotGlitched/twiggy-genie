@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.local
+backend/.env
+frontend/.env.local
+backend/twiggy_genie.db
+backend/evals/results.json
+node_modules/
+.next/
+.DS_Store
